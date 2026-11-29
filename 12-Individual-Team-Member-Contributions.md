@@ -6,10 +6,10 @@ The team has four members. Each member owned one module of three features end to
 
 | Member | Name and ID | Module and features |
 | --- | --- | --- |
-| Member 1 | [Name, ID] | Patient and Doctor Management: F-01 Login and Authentication, F-02 Patient Registration and Profile, F-03 Doctor Management |
-| Member 2 | [Name, ID] | Appointment Management: F-04 View Doctor Availability, F-05 Book and Reschedule, F-06 Cancel and Manage Appointments |
-| Member 3 | [Name, ID] | Doctor and Medical Records: F-07 View Appointment Schedule, F-08 Record Patient Diagnosis, F-09 Create Prescription |
-| Member 4 | [Name, ID] | Laboratory and Billing: F-10 Request Laboratory Tests, F-11 Manage Laboratory Test Results, F-12 Generate Bills and Process Payments |
+| Member 1 | [Hasibur rahaman shanto, 2110687] | Patient and Doctor Management: F-01 Login and Authentication, F-02 Patient Registration and Profile, F-03 Doctor Management |
+| Member 2 | [Md sadaf shahriar, 2130276] | Appointment Management: F-04 View Doctor Availability, F-05 Book and Reschedule, F-06 Cancel and Manage Appointments |
+| Member 3 | [Sumaya binte sadia, 2220179] | Doctor and Medical Records: F-07 View Appointment Schedule, F-08 Record Patient Diagnosis, F-09 Create Prescription |
+| Member 4 | [Md abdus sadik,2331302] | Laboratory and Billing: F-10 Request Laboratory Tests, F-11 Manage Laboratory Test Results, F-12 Generate Bills and Process Payments |
 
 ## 12.1 Contributions by member
 
